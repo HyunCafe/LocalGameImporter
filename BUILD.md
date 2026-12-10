@@ -48,3 +48,5 @@ A `.pext` is a ZIP with `extension.yaml` and `LocalGameImporter.dll` at its root
 `SHA256SUMS.txt` records each included file except itself. The packaging script verifies archived files against their expected hashes. No independent source-to-binary reproduction or security certification is claimed for v0.3.2. The binary is unsigned.
 
 For a repository, commit the source project. The `.gitignore` excludes local outputs, settings and common sensitive files; attach the separately built `.pext` to a release when ready. Review staged files before publishing: ignore rules do not sanitize files that are already tracked.
+
+Before publishing a user-visible change, update the canonical [changelog](CHANGELOG.md) for the package version. Keep test details in the build or verification record.
