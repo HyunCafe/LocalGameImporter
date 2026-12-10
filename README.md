@@ -2,6 +2,8 @@
 
 A native Playnite add-on by **HyunCafe** for discovering installed Windows games in local folders. Version **0.3.2**.
 
+[Changelog](CHANGELOG.md) · [Build and packaging](BUILD.md)
+
 ## Why this extension exists
 
 Playnite can manage games from many sources, but manually installed Windows games, standalone executables, and non-store libraries can still be tedious to add one by one. Local Game Importer was built for people whose games live in their own folders: select a scan directory, review detected launchers, and bulk-import selected titles into Playnite.
